@@ -1,7 +1,7 @@
 {
   "jenjang": "SMP",
   "nama": "E-Ujian SMP Dua Mei",
-  "generated_at": "2026-11-27T03:46:47.592Z",
+  "generated_at": "2026-11-29T17:53:29.476Z",
   "jadwal": [
     {
       "id": "JDL-SMP-0001",
@@ -13,7 +13,7 @@
       "jam_mulai": "10:50",
       "jam_selesai": "11:30",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbyJU5s-Xw8OPfIHFu_R-V2iFzZNF0kfHa1XyKYzPSILnr-AQbj2FB_jElcVbgqkaLXF/exec",
+      "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
     {
@@ -26,7 +26,7 @@
       "jam_mulai": "10:50",
       "jam_selesai": "11:30",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbw_prUHHsKCfxfyOJ-LVLnMeeWb1DaiIP2Aubn3sxNyG24TQsUWV-YR1SMaGWHHrcoD/exec",
+      "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
     {
@@ -39,8 +39,86 @@
       "jam_mulai": "10:50",
       "jam_selesai": "11:30",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbxSrvobAS4K0TEM-jHMZoictsLpzfpnLpxabRCAWnCd-Eu6zCvDssBmkxMVRtdV4gvS/exec",
+      "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
+    },
+    {
+      "id": "JDL-SMP-0004",
+      "tanggal": "2026-11-30",
+      "kelas": "VII",
+      "kelas_id": "KLS-SMP-7",
+      "mapel": "IPA Terpadu",
+      "mapel_id": "MAP-0312",
+      "jam_mulai": "7:15",
+      "jam_selesai": "8:30",
+      "status": "AKTIF",
+      "link_ujian": "",
+      "catatan": "Jadwal Senin"
+    },
+    {
+      "id": "JDL-SMP-0006",
+      "tanggal": "2026-11-30",
+      "kelas": "VIII",
+      "kelas_id": "KLS-SMP-8",
+      "mapel": "IPA Terpadu",
+      "mapel_id": "MAP-0314",
+      "jam_mulai": "7:15",
+      "jam_selesai": "8:30",
+      "status": "AKTIF",
+      "link_ujian": "",
+      "catatan": "Jadwal Senin"
+    },
+    {
+      "id": "JDL-SMP-0008",
+      "tanggal": "2026-11-30",
+      "kelas": "IX",
+      "kelas_id": "KLS-SMP-9",
+      "mapel": "IPA Terpadu",
+      "mapel_id": "MAP-0316",
+      "jam_mulai": "7:15",
+      "jam_selesai": "8:30",
+      "status": "AKTIF",
+      "link_ujian": "",
+      "catatan": "Jadwal Senin"
+    },
+    {
+      "id": "JDL-SMP-0005",
+      "tanggal": "2026-11-30",
+      "kelas": "VII",
+      "kelas_id": "KLS-SMP-7",
+      "mapel": "Prakarya",
+      "mapel_id": "MAP-0313",
+      "jam_mulai": "8:50",
+      "jam_selesai": "10:00",
+      "status": "AKTIF",
+      "link_ujian": "",
+      "catatan": "Jadwal Senin"
+    },
+    {
+      "id": "JDL-SMP-0007",
+      "tanggal": "2026-11-30",
+      "kelas": "VIII",
+      "kelas_id": "KLS-SMP-8",
+      "mapel": "Prakarya",
+      "mapel_id": "MAP-0315",
+      "jam_mulai": "8:50",
+      "jam_selesai": "10:00",
+      "status": "AKTIF",
+      "link_ujian": "",
+      "catatan": "Jadwal Senin"
+    },
+    {
+      "id": "JDL-SMP-0009",
+      "tanggal": "2026-11-30",
+      "kelas": "IX",
+      "kelas_id": "KLS-SMP-9",
+      "mapel": "Prakarya",
+      "mapel_id": "MAP-0317",
+      "jam_mulai": "8:50",
+      "jam_selesai": "10:00",
+      "status": "AKTIF",
+      "link_ujian": "",
+      "catatan": "Jadwal Senin"
     }
   ]
 }
