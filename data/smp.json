@@ -1,7 +1,7 @@
 {
   "jenjang": "SMP",
   "nama": "E-Ujian SMP Dua Mei",
-  "generated_at": "2026-11-30T15:52:09.612Z",
+  "generated_at": "2026-11-30T15:53:36.614Z",
   "jadwal": [
     {
       "id": "JDL-SMP-0001",
@@ -129,7 +129,7 @@
       "mapel_id": "MAP-0387",
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
-      "status": "NON AKTIF",
+      "status": "AKTIF",
       "link_ujian": "https://script.google.com/macros/s/AKfycbxHO_RRUnGNLvsWh00rcd5CzOo00-ZgLsu6max3u6OBYnJPWt8_QWbc8booJdd26Qn__w/exec",
       "catatan": "Jadwal Selasa"
     },
@@ -142,7 +142,7 @@
       "mapel_id": "MAP-0389",
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
-      "status": "NON AKTIF",
+      "status": "AKTIF",
       "link_ujian": "https://script.google.com/macros/s/AKfycbyut0itQsFGoCi5B9LifOPSxynhHyXqk06LpZ1P8jZjdfIKwmLWb7p04PWy9f2EOvQhdA/exec",
       "catatan": "Jadwal Selasa"
     },
@@ -155,7 +155,7 @@
       "mapel_id": "MAP-0391",
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
-      "status": "NON AKTIF",
+      "status": "AKTIF",
       "link_ujian": "https://script.google.com/macros/s/AKfycbyFRBMV9s_guTtlB_BIlg9nAMpeH-CNlFKutJAuKAauokuWaoF706Hl2GDmPFVwj8AJfw/exec",
       "catatan": "Jadwal Selasa"
     },
@@ -168,7 +168,7 @@
       "mapel_id": "MAP-0388",
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
-      "status": "NON AKTIF",
+      "status": "AKTIF",
       "link_ujian": "https://script.google.com/macros/s/AKfycbySQyD8uraeqD5jedVyvokbfcSX3GXr2y2mcXj_fsgA_uUpSqA2ZXBT8cG_W3OJ1DyP-A/exec",
       "catatan": "Jadwal Selasa"
     },
@@ -181,7 +181,7 @@
       "mapel_id": "MAP-0390",
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
-      "status": "NON AKTIF",
+      "status": "AKTIF",
       "link_ujian": "https://script.google.com/macros/s/AKfycbylCt_MtFRSJc-JWv4uR0C3-38trNtMLvl0vSwcNCMB6fM5c4YIXMrBr6ZYiy__IQUmvw/exec",
       "catatan": "Jadwal Selasa"
     },
@@ -194,7 +194,7 @@
       "mapel_id": "MAP-0392",
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
-      "status": "NON AKTIF",
+      "status": "AKTIF",
       "link_ujian": "https://script.google.com/macros/s/AKfycbxo0_yDa5GzefPQfNlVdVdO0B3Lg4vzHkJusaFCQXmw-mTNmnvVmjOUiTaKWWgR2yLVgg/exec",
       "catatan": "Jadwal Selasa"
     }
