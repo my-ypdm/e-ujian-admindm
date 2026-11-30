@@ -1,7 +1,7 @@
 {
   "jenjang": "SMA",
   "nama": "E-Ujian SMA Dua Mei",
-  "generated_at": "2026-11-29T17:53:32.000Z",
+  "generated_at": "2026-11-30T00:36:28.882Z",
   "jadwal": [
     {
       "id": "JDL-SMA-0115",
@@ -104,7 +104,7 @@
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzxKCoFifeqd0USAvYsD9qOTyyNHWxovVLzHE1co8iKx_4YcqcSXWlsSBkpNHmpJulDJw/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -117,7 +117,7 @@
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxDdvDtaIg3iLm_FwNXdDa1TZoMYFLttx3KQACPsPh-WctAynf-JidMHNJzZNV0ItIW/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -130,7 +130,7 @@
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyGgvrptUOp_ptdpbVVCSdSlARN-uAhLpOCLVEmXEKyVCiytxn9tBSaDHlU9B7KGHCpnw/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -143,7 +143,7 @@
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwpm4iNqUT0qCe2qKgtUo38UrgEkuRzIfzDBkC5M1ebyO0VscmQAg62EWWEfwwksODH/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -156,7 +156,7 @@
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyEen8mPIqbgFbKapbi7-LvpfgVaorzjPg-om_TmIEyy_4l05Vcs8XRXhlPUkFBSBYh/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -169,7 +169,7 @@
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbz9PxPHQJje10V9X7ti6qli-4U5poXlbBMcniFR3MmfoieR2MRtIwsW7Ms2da2FCNk1/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -182,7 +182,7 @@
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbx5uK_Eh66G_JMOyEQdeXogfhA7PK2o7wdyBJaEr2a9JuKQdB3OuomvlZrZbIFBF3VX/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -195,7 +195,7 @@
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzpSO4RKq5nvvcrEr6DZ8Jj2FJxc8WuieVZVfyhNKBBlyrJNRjMep7StyJAuDreU894Ag/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -208,7 +208,7 @@
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbymrKIYcJ8vIDdNsAnEIyqGBs2F0O1GyhpI79Tnz0xM6uWDnnDSYPPQdHMGZFVVYJgl/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -221,7 +221,7 @@
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyi62Eb_xRejUHaP-iSOweDxes6VqbjPOVtYrrXpWKy58TgAoCvwaNmrwf-SB7vV0Dg/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -234,7 +234,7 @@
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxArPix_5N55E9bOBa8NbB7ncNVz0copCMKK4E1emY8VW9QSR9cVwp8Yb7PSgDsD5IEvw/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -247,7 +247,7 @@
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyjDRi6KnhUgfcxhrvcBvGXB_tpA-Uh1jCDPICxHYZJyroJzkUCzo2-cC-wDq9op_AIEw/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -260,7 +260,7 @@
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycby0KPn35R5mh0qn7kffqf4B4ZEGlBmbnpNWS6G16dQwp20ijY376v03va3LL1AOAoQu/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -273,7 +273,7 @@
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxfve9oVfiSJ9pHR7qCIsYVNLDhnU6IQUDt6QwSxrWwZTLH8CQIQzxkwll9TKsTsfLGCg/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -286,7 +286,7 @@
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwyScE_wdIUrRREat-ksw1FdY_F6y-XTc-nwtPgW0oLFpaipKH2pO-80fBFGKUTz9BY/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -299,7 +299,7 @@
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbx7MKyPxsjBw0GPVWEs3N_fKB8vPoyUATUcxeTWK8_Rp59sqIS2mNqWFUTxT9RUZ_1HTw/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -312,7 +312,7 @@
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycby--Z5D52IISAh4xNPOW1ViBIxqZ2g1G7ip5tfYBA3u0xrlWQQR2awbGxH1Y011HCrWFw/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -325,7 +325,7 @@
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzLsJyLki-TEeRl2TEv3YV_aKbQqPqh3tzuOfIYnI1dt_tBzwp6sccD3c3FCm4j6_mQBg/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -338,7 +338,7 @@
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxXbUSAnIE-HreENb_UMU5D105PDZt6AJqkrxIBer7Qkeq_D4VBWA7NhFSgjMRuVbEm/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -351,7 +351,7 @@
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwf7lJAeCTgxOUtzCXzoZSDm5yVkk1cj2qwFq_v5GLMbuN45HCjU04Yx5PbEovpRBj5/exec",
       "catatan": "Jadwal Senin"
     },
     {
@@ -364,7 +364,7 @@
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxKN3zHdrBX65hGlGUZJw7ufU5yqDa0cmA9GOuO2KuzkUQ0M70PcO-LxBj82YaDHek/exec",
       "catatan": "Jadwal Senin"
     }
   ]
