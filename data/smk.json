@@ -1,7 +1,7 @@
 {
   "jenjang": "SMK",
   "nama": "E-Ujian SMK Dua Mei",
-  "generated_at": "2026-11-30T00:46:43.712Z",
+  "generated_at": "2026-11-30T15:52:16.055Z",
   "jadwal": [
     {
       "id": "JDL-SMK-0001",
@@ -12,7 +12,7 @@
       "mapel_id": "MAP-0300",
       "jam_mulai": "10:45",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -25,7 +25,7 @@
       "mapel_id": "MAP-0301",
       "jam_mulai": "10:45",
       "jam_selesai": "11:30",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -38,7 +38,7 @@
       "mapel_id": "MAP-0302",
       "jam_mulai": "10:45",
       "jam_selesai": "11:30",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -51,7 +51,7 @@
       "mapel_id": "MAP-0303",
       "jam_mulai": "10:45",
       "jam_selesai": "11:30",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -64,7 +64,7 @@
       "mapel_id": "MAP-0304",
       "jam_mulai": "10:45",
       "jam_selesai": "11:30",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -77,7 +77,7 @@
       "mapel_id": "MAP-0305",
       "jam_mulai": "10:45",
       "jam_selesai": "11:30",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -90,7 +90,7 @@
       "mapel_id": "MAP-0306",
       "jam_mulai": "10:45",
       "jam_selesai": "11:30",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -103,7 +103,7 @@
       "mapel_id": "MAP-0307",
       "jam_mulai": "10:45",
       "jam_selesai": "11:30",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -116,7 +116,7 @@
       "mapel_id": "MAP-0308",
       "jam_mulai": "10:45",
       "jam_selesai": "11:30",
-      "status": "AKTIF",
+      "status": "NON AKTIF",
       "link_ujian": "",
       "catatan": "Simulasi Gladi Bersih"
     },
@@ -129,8 +129,8 @@
       "mapel_id": "MAP-0341",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbzpthx0-hfcDFatVkrZvddprcPzVkUX-32TbCzZ8neWNxiI0o_Qs3_16h7GY0waRUwWQA/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -142,8 +142,8 @@
       "mapel_id": "MAP-0344",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwhTigzq6wkYzQGPffu5g80TA3_YLmtumH1NEUOoG00x9gYNUu8HYtEocI3hV0cUhSo/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -155,8 +155,8 @@
       "mapel_id": "MAP-0347",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbzrDdjzh-5oAQjy81cbYZFCDYUqlv1A_6DJj07ghNThtPrxmQgRy_H7JUVo_ky3JGwCWA/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -168,8 +168,8 @@
       "mapel_id": "MAP-0350",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbzJ7k1nXY6JOJ1DNG8MjpJtaxexI5yBrQBqD1lW9FyGNF6N23DPmvufJUTXDndpnriv/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -181,8 +181,8 @@
       "mapel_id": "MAP-0353",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbx0Ozhx_8U_GQpdAjJyTmqN5jv-Pf5FBJ-5s4n6qTbkJrLgj66yinJMD3FOAtin3K_t/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -194,8 +194,8 @@
       "mapel_id": "MAP-0356",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbw60wH_I4okoHgRGAybKBiEOxRFaifpk8qbliWsLKa5d-ENE8PYCNwx2fzyH9HAtxcaPA/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -207,8 +207,8 @@
       "mapel_id": "MAP-0359",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbyCxlSHiOkss_qA7SlRuB25wDP31ZTlbMrDTJA5_bsUY7xqh9Etp3F3VNdDaUChpJLF/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -220,8 +220,8 @@
       "mapel_id": "MAP-0362",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwu15WbmbaP53QusWdZA6M_IE9lJK_kApHkmIYXZUqJvxgckZ4Tlsq8XogaoIFBDgQW/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -233,8 +233,8 @@
       "mapel_id": "MAP-0365",
       "jam_mulai": "10:35",
       "jam_selesai": "11:45",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwjJA72KtUaDAqECZg1oF9xvDEwZ9xfIoxNOIR7kjxn1Ejm2V1_1FhE3AB9oKkAY8fyDQ/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -246,8 +246,8 @@
       "mapel_id": "MAP-0339",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwDuX_G8CjEEgTWQQ_Ro-_Emi1Fb1QKiLUeotkrHbKgQIwb2KAop-0ZkSIZM0aUKbIz/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -259,8 +259,8 @@
       "mapel_id": "MAP-0342",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwIeqZt87bfC6syPFDOEqCbGPf4v3rMwuo2feJKu1fuIX6nWLTkP2fVZ1sQjFq8KyR4zw/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -272,8 +272,8 @@
       "mapel_id": "MAP-0345",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwtJp_SdMMTt5Y0EA_6vzShJYqap77QL9T7NxhFK9o46CQ29x0sAib3e3QYEczZXrJo/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -285,8 +285,8 @@
       "mapel_id": "MAP-0348",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwnyzlQ4cAAa-oKocNDaxt_3h628STTiBmQfQTyPtufyjcgUSTafnx5e2gJKL9dfalKBQ/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -298,8 +298,8 @@
       "mapel_id": "MAP-0351",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbz71wJTgP9QfrddyG0HkGwlr7gsfDqvBjv3HfIE_czNtI1zHGdW-72Eoc0YLUwIUMsl/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -311,8 +311,8 @@
       "mapel_id": "MAP-0354",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwantItQLu7El4I_mZLam7ywfBH0SnNAG3zRko62yf7DWsH5IXS_zapZN8DwlqhAFX4/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -324,8 +324,8 @@
       "mapel_id": "MAP-0357",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbxnsWwFPNo3BRxUljF8AgyLuUopyKRXPjivlVGPkXIoXPd5zH4bPy_sJkfeWPixF0w0yQ/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -337,8 +337,8 @@
       "mapel_id": "MAP-0360",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbyggBNK_LapNsTSHqsMEaK0JwQH-C2g0DdPPEQS3eom2p35iapJimttLXPRKfkPoPkV/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -350,8 +350,8 @@
       "mapel_id": "MAP-0363",
       "jam_mulai": "7:15",
       "jam_selesai": "8:30",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwnI6kKjEKl1Ckb4-3oD3ODrxLpxGzNq1_y4VJVz5FRZoOxmuX9c36SSaArOJwkQX6U/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -363,8 +363,8 @@
       "mapel_id": "MAP-0340",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbykcICx2y-kCjn6mtqW0SY7zSTKERb21XCkFt-Ata1DBhEId7vNGi9TCcjbAICp_w5U/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -376,8 +376,8 @@
       "mapel_id": "MAP-0343",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbzpczVIc15dcrICnwviidGc_Hld4stOxPQkiwdgY4o546aniiuRxj0zO1cT1dc9SZdTqw/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -389,8 +389,8 @@
       "mapel_id": "MAP-0346",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbzcJSlrU-jfulNrGMN9rgofQz7L4ZaBFJt4H5HAhv35nxfS4Z_lB_fGo9KqZO1NVlTYtQ/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -402,8 +402,8 @@
       "mapel_id": "MAP-0349",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbxTiMKGZX1DzhpHdtAlrAtU-vFjtJKSxyxjPFBqT-JklhNycobHZ9BVQaaQ99JSC-UA/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -415,8 +415,8 @@
       "mapel_id": "MAP-0352",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwnEsVAymky3syXPQyXTMRSBK15SAbrsDESXI38zyuZ0cRXPk8N0VYVlVyTJ0BcIZIOQg/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -428,8 +428,8 @@
       "mapel_id": "MAP-0355",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbxmBUk4eGoNPmuiriyvQmhpQxPflB2ELiseBHANLm2n2H-wClujLn0DByYGvtL_M0kF/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -441,8 +441,8 @@
       "mapel_id": "MAP-0358",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbyvArfXSO64s-mHvWkfJh59f1iUWeo9bjN53M8fc7RiPg2E11EDbsE2bafX0N_Ym-0Z8w/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -454,8 +454,8 @@
       "mapel_id": "MAP-0361",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbybbRDk_4Td7bslawQb_jPbS2MhfE74i_U41wz5RpA32vP2-SltDZwp02kjDzBwEEqaYg/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
     },
     {
@@ -467,9 +467,360 @@
       "mapel_id": "MAP-0364",
       "jam_mulai": "8:50",
       "jam_selesai": "10:00",
-      "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbw83K1DG0nSpuGoKPqN1XEhlYyjOE-KFf28aA9J9lWHQpUoUWjAv2cxHea_5xNJMHRM/exec",
+      "status": "NON AKTIF",
+      "link_ujian": "",
       "catatan": "Jadwal Senin"
+    },
+    {
+      "id": "JDL-SMK-0039",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X AKL",
+      "kelas_id": "KLS-SMK-X-AKL",
+      "mapel": "Informatika",
+      "mapel_id": "MAP-0395",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwkhQC6dWl_uNOmvjYD4ACD7d3OOOP-6j8FxL8H1P9zy9m4If3xFJIS2yZtsgrwkKtlgA/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0042",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X DKV",
+      "kelas_id": "KLS-SMK-X-DKV",
+      "mapel": "Informatika",
+      "mapel_id": "MAP-0398",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbx2sZmLwc3f9iEaIhbhWSRxoBj_A3L_FewE2SecZnfJhsfz1lY4814vdVLd4VYO0sRSNw/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0045",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X MPLB",
+      "kelas_id": "KLS-SMK-X-MPLB",
+      "mapel": "Informatika",
+      "mapel_id": "MAP-0401",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwS3KarJZox69QQPqHSV-cY8JbbV-15_kPQVhYRKDtmD8DBFbrA1ZsA1W_q_yOKfYagUA/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0048",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X TJKT",
+      "kelas_id": "KLS-SMK-X-TJKT",
+      "mapel": "Informatika",
+      "mapel_id": "MAP-0404",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzWVNhPTPM8NlUOwzPmHQ_-pjxljdrfyqduMvDg4PGVzJ_PnmpuqXgWCCX9UrE1m_J6/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0051",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI TJKT",
+      "kelas_id": "KLS-SMK-XI-TJKT",
+      "mapel": "Administrasi Server Jaringan (ASJ)",
+      "mapel_id": "MAP-0407",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbz0qzED4ogZCz6RN4J5yLKLXLvDZI2YnAfWrKypzc5WYGRG1uwR2DZ3lOUllQm6J-fCbQ/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0054",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI MPLB",
+      "kelas_id": "KLS-SMK-XI-MPLB",
+      "mapel": "Administrasi Umum",
+      "mapel_id": "MAP-0410",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbz4eSyiDVcNXJicTgpIo7fUTXRtCaw2g2ycqtwAVSVRSi3Ongslg6MD1Y8f8pEgLIb1FQ/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0057",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI DKV",
+      "kelas_id": "KLS-SMK-XI-DKV",
+      "mapel": "Karya Desain",
+      "mapel_id": "MAP-0413",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbx2CdzYhWrq1rSbt3rL3-BvQQn0Rpjr6o5hXwmwamHz_NqHwgknIbjYy9bar_gYAS6J/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0060",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XII TJKT",
+      "kelas_id": "KLS-SMK-XII-TJKT",
+      "mapel": "Administrasi Server Jaringan (ASJ)",
+      "mapel_id": "MAP-0416",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzlEEqfRdqo8UWDce952NRZXQ3sy9PD056kwz4HFm3f0DGrCSORpMB870PUa7fJQTvGDg/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0063",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XII DKV",
+      "kelas_id": "KLS-SMK-XII-DKV",
+      "mapel": "Karya Desain",
+      "mapel_id": "MAP-0419",
+      "jam_mulai": "10:45",
+      "jam_selesai": "11:45",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwHRrwiSfZ0MZcHa67EnSxTIBXtFt-7ZpJo445s6FiUKigTXHKmFnXXwzWPw8AoBqEv/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0037",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X AKL",
+      "kelas_id": "KLS-SMK-X-AKL",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0393",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwntt98naS862OdwOVBpY3qeOjuaMfe-WOEauULRLLLN6WDIm2PDEsSvn468VnPTn-y/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0040",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X DKV",
+      "kelas_id": "KLS-SMK-X-DKV",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0396",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxXt_gXMZcsbmHeheHZhJL-yh95g9qwpQFaGAOkI8oa5kx2G300nj9DqVfo2u0Xs-O-/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0043",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X MPLB",
+      "kelas_id": "KLS-SMK-X-MPLB",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0399",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbziV20s4RB8QmoKarbGSZHO7F-j0uI7OivtmAeInGXnMosEB5eXKPnaoed6rB9cpEcaFA/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0046",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X TJKT",
+      "kelas_id": "KLS-SMK-X-TJKT",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0402",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxU-JLmKYom78fJK74_uiHVwhEAwnQJT7vjdH4GjnwvJzjppfQYQA7AlVRtiIuHDHFj/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0049",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI TJKT",
+      "kelas_id": "KLS-SMK-XI-TJKT",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0405",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzvJVulP4Bqz8_QT2v1QyGYlOHOCwmHE2aXRGYUI4-aL23beyDzKNhP4EksdMK-FffS/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0052",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI MPLB",
+      "kelas_id": "KLS-SMK-XI-MPLB",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0408",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxO3Paj5NG-witUcHBsYoMWAHVYz6Cv8fHsuwk25tBFEWh8frc9grU2YGMlKtgFQrPB/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0055",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI DKV",
+      "kelas_id": "KLS-SMK-XI-DKV",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0411",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxW-ZDOrhjkrvsHPEIxss5XtgP4Q5pktHcH2eXiZ5KcEkWw-5j5RVFyj_mnusrUkVHXRQ/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0058",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XII TJKT",
+      "kelas_id": "KLS-SMK-XII-TJKT",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0414",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbw49a47YwCfNGgo-GiSB95UoqwP5snvBLN5kkLXbXhR08uptVRBd8C0xb0SB0EgCRxveQ/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0061",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XII DKV",
+      "kelas_id": "KLS-SMK-XII-DKV",
+      "mapel": "Pend. Pancasila",
+      "mapel_id": "MAP-0417",
+      "jam_mulai": "7:30",
+      "jam_selesai": "8:30",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyOJkjyhxjPwqXKupSuh_GrB9xm8YJXrUINL-UyhjJVwOIA-I6UXJxG3dWAUW1MgjVW/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0038",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X AKL",
+      "kelas_id": "KLS-SMK-X-AKL",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0394",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbx_CKVzsaQKEbKx9A6dYCozQGYGYcslGlI7LQmpktR21tn0hX2qG4_t31zn2Dw9ukc-/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0041",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X DKV",
+      "kelas_id": "KLS-SMK-X-DKV",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0397",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwH0-JZCjrQg-cYsIqE0UF9o59C4uf5fNAD71TDyQNcl6QVqdyHWKtY46UnqoULeU0D1w/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0044",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X MPLB",
+      "kelas_id": "KLS-SMK-X-MPLB",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0400",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycby29hSo44ZnTbJzlnYY8DkIeJ-SIIahEqCiXQ51MLEzNXwE3HyXGf1_kuapkdseJaQ/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0047",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas X TJKT",
+      "kelas_id": "KLS-SMK-X-TJKT",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0403",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbynBAypaXfgsi3LbLZ_b6SZS5tuRgZgbrN65ckSRq8Djix7_aqa1fegzuEtXTCH1HhC/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0050",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI TJKT",
+      "kelas_id": "KLS-SMK-XI-TJKT",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0406",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbynbVp6gSOlnWqbOSXxAuFsA_LGBhHa_qjj4_FKpNBEjhGnmQn4WsDMkbV1Pazdu5slKg/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0053",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI MPLB",
+      "kelas_id": "KLS-SMK-XI-MPLB",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0409",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbz1XbtoI0HdnLvdS49hxqT4J5SLJIEdGr9JrE_czQvm59W9nyMeEjFBlXu42syc9w/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0056",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XI DKV",
+      "kelas_id": "KLS-SMK-XI-DKV",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0412",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxzt_7vmlU9TpNTd9GvhUsxC3ksYqLG5cAsrxtbilUlOfXHCEN8DIl7eXVAxas1OkxZ/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0059",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XII TJKT",
+      "kelas_id": "KLS-SMK-XII-TJKT",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0415",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyJFy99pg6xOQn7HS7Tv4TCrtQl2T_igSbMF9FCxdVmmX29a_QA56NBWenpikrV1eRG/exec",
+      "catatan": "Jadwal Selasa"
+    },
+    {
+      "id": "JDL-SMK-0062",
+      "tanggal": "2026-12-01",
+      "kelas": "Kelas XII DKV",
+      "kelas_id": "KLS-SMK-XII-DKV",
+      "mapel": "Matematika",
+      "mapel_id": "MAP-0418",
+      "jam_mulai": "9:00",
+      "jam_selesai": "10:00",
+      "status": "NON AKTIF",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwTIqelo2M0VTPCILTTY4fMH_H3IPEFsVof3-c4C5ZzFlYEruZMxaVe6jL-JvG0Zb2Q/exec",
+      "catatan": "Jadwal Selasa"
     }
   ]
 }
