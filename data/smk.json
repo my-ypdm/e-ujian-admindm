@@ -1,7 +1,7 @@
 {
   "jenjang": "SMK",
   "nama": "E-Ujian SMK Dua Mei",
-  "generated_at": "2026-12-01T16:39:03.233Z",
+  "generated_at": "2026-12-01T16:40:57.363Z",
   "jadwal": [
     {
       "id": "JDL-SMK-0039",
@@ -364,7 +364,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1spGP9SVrMED0E6lrOHtblFu2aKLZXNYHbm4sRA5rqy0/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbx-rm_bz94Um4pCniyTihD9asRyEhUhnYRZLcJ1IWIfz7sm2O5Dyhj1jyI5x_xdVWFUuw/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -377,7 +377,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1Cf6ffPm52ThLMpZAMqiI22ojzEj-0DsjQFNmyQsi858/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxtZCQt_PKExiIZlhf43APRIFs_OLNI5EGQsgBKiUS79k_6TbSs7FmLixNCZiC1NAZQ/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -390,7 +390,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1_6vvU9bOmK-8fnUD5rEUf2t8EwCoV4tWa6Xv2w8C0cU/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwEk7jjFTz9NG4JdLF7pb0QU5ZzSBF0O4VRFv990HDSmNaG8iSwSE_FDxPZLkWkHXVk9w/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -403,7 +403,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1KmJ4ZuI9eU9nnrCgbBbdrmVWw3VHX0NuM1mt4TrIB8w/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyP9s_NIrG3uOaoLsLC4UTvrdHqEqKZR_CDedRnkMzF7zpw5yGeWQu20s59K2WW_w/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -416,7 +416,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1jNufovNz8nOG_SdrYwxAFFxr5zB8C-_3hVUHjII4VmU/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxO-9G2QysBwJF134HG9LHAbjuU38PkdWc6D7ygvZvmsHf5hadbDVewIjF2PNs_m0v7/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -429,7 +429,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1g03EF5pP5DI9KVXtTrg6N6Um_kGoFtvGeHSqodsO-OU/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzm1jyQ_hT4BrNPNcR1GmnE7qjNz9AP_i0B-GJPvWdhOqIGHAIaKTyQIxEMyqqvdl9dDA/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -442,7 +442,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1QGBmDhicfR3QDJe2WSNCF71G-uACKr8G1sTEak15ivU/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyQzlAYO8qmWzsOKeRsxApQ5TK2yZZ-vm--VlzoSCb2-bABUsN1GCvzbJBA-u7EGUg2/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -455,7 +455,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1hJV9GC8T_8UelM19fEj_rtW3h_Zhw8LJo4Tq5VOEQZc/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzWEKOcTZDWFF4c3LZtqYJLrSe1pQmL5ZfoZ59djim5GzZ9SqT1IClVQVF7DqlNzeMBOw/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -468,7 +468,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1FpXV48gC-TXl7bs_rN2Q4lGH0idFJDeLYjElp_h8Ew8/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzy46JPe0sO2-YgSS_Khjd5Dj5mY_xogN4t1BBHfQWdt7BF2RyR3_V1E9mt5HwZuRGj4w/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-3"
     },
     {
@@ -481,7 +481,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1w8ttu1kHBrdjhpTbmpFDQySUIMYdpdkOL6BSRVwEZYY/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyD_7-jm0iVO5kc_w_a6FpMXXdHy11i2-dPwJBZV0SLoTElX6Nx4JalsmgBE30ZPatF/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -494,7 +494,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1DZRbN4xuqriRCgFXveNrotQMpvSVSO5In0xpKkm-FSc/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwL5GhSNxqupk_oQO6QfWYr6EuYLcta8_Tc1h6BSm8sTgWI3irPALLmI0xZMEO2OM7t6w/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -507,7 +507,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1bMHb_ifgqSbKVyo-9pyLM0S8gMzm75Tj1NUGNOoirLs/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwPQCoQk72iwuar6ew4yquGpmPIka4C5Nz8Gpo4mAIVZuLGcz4M-KUwMGIwgT_32_YiHQ/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -520,7 +520,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1lOUmrhc9o10tdHv7KrBiz0Z3Q2MkvkQ3tBlvD_PjF5w/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzAjhVtCsPIh_djqi4mVePLB53-bymYuE2JJhjvUeqByRd7b5veZ4N4DGdlfluNclm0/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -533,7 +533,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1SoStyIoRs4OiS933aSy8A8qLNhxaI28HDQUJl4o5su0/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwaRbWXolOV62BA2VCZKfneuqxH12tPTPIYWKkCutCR0E5j31ZDzLGwKtkz0xnkqInEpQ/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -546,7 +546,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1lEgUR1wvHOV7I3_eHgT125aajBot7FU5utoGIu4UIsY/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbyv6zpV2qR-1KgklGoMkK8jL_XJ6lh8ovWE4xFJTTDjhApPVD2oHUt5yuQQTp07UlwjfQ/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -559,7 +559,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1LRu3RyqLG6pAZwr6rrwj695ubu2sOnD3xJVDnWOjidU/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwJKIvWxtTwJYVgV0UVYbOmBDvc7cLM_oyH4BrHdQkyTkIRszgLShmTvryS5csYDrMs5A/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -572,7 +572,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1O7NKNoGLznNALK59D_v0X43QO2OtZaVoonYJt4Sx5WI/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbySePI_HaAYVt9x7-xrhY2pFGmdHU4nhvsJbnyor3fdB-SXfmzTcyCXhZh4lmV87g9Uiw/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -585,7 +585,7 @@
       "jam_mulai": "7:30",
       "jam_selesai": "8:30",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1GwoP4ioHxYCU04xrvLyv-gQdcr0qTkmKZ8Dr-qw3sAk/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzzu6RcOVY5TKuAhnVW5OtktRDaFZnzg5Hz8_AdloOdSy0VHfD_0uZ30pI4ypWnmP8zzA/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-1"
     },
     {
@@ -598,7 +598,7 @@
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/14TiryD2lp4hJWYtFyzAyj3O4JAQSaSFLRYTvEEG0zZc/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzCUPJc2SqvVBLqldORWZx1k3g0cQgt-kE6gld058tw96eIlulbFRNNRh0xSQ-W2Hxu/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-2"
     },
     {
@@ -611,7 +611,7 @@
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1p5avSNID9_LRxWFM-8eeteSpV6gS3PF06F_Xac0aelU/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzBApoTskwspJGxYFaqqzhqbsNfV88Yj8VZ3cJ_FZIr_1X0FMRpcC5XWkHQd5pn5oV3Gw/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-2"
     },
     {
@@ -624,7 +624,7 @@
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1DsD6k8Am5TVdVdCG0D0uw47No9S1_Xqu6FpJtZNqox4/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbw_WoKxF4DEJ8gBRcasUbsw9SMmHRtS4lMUbKNmC0krK9ySyqmx--ewlQmSiFliVPVj/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-2"
     },
     {
@@ -637,7 +637,7 @@
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1oC0kx7ibwK9438S94fnUMRIQlRQaxSTF9dsmEatfA28/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwHng1enwirRcaREKg4kWbP7tKQxupXn9U5DA-Ao3_R_fEuxHFqCyWzWHPuF09-V8Pe/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-2"
     },
     {
@@ -650,7 +650,7 @@
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1RouhzFMgSOjHFkDiE14c16EpXQ6TfksVOrXQ89YlGAw/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwXTg6gfueA5bve-bR6O4swsneqV2DftMK4V2yC-y1FxW4yqt9UR9tgXQ-qx93XjaI/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-2"
     },
     {
@@ -663,7 +663,7 @@
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1oA2cgHkmJJ1GFQomj_LMtuWWjORa9h8bOH80phC021U/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwPqCYJegO_01Gdm1yAJxtOsGoWJoGVlPmWdnszJEGB7ax3WXkL2TyVALLPWvoxU261/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-2"
     },
     {
@@ -676,7 +676,7 @@
       "jam_mulai": "9:00",
       "jam_selesai": "10:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/1dR4zYmgBcQemqVfkckDe_ihEMnAO6CviDYE-8Al6sJ4/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbwik8NQUtcgQxRzSS5CanDwhT6Irtn67pRXPMRQCeJW4KMKny5giyU0NX3K_i2VydXKCA/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-2"
     },
     {
@@ -689,7 +689,7 @@
       "jam_mulai": "9:00:00",
       "jam_selesai": "10:00:00",
       "status": "AKTIF",
-      "link_ujian": "https://docs.google.com/spreadsheets/d/11uxMsR2Qzg2_EgbQCvz5VSaMfdZbShQQTYlHr-hgVAI/edit?usp=drive_link",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxDjK0gwc_-Kw7oq82Ohl5vVzSbPBkByBCPLbCUvxrsHQ9JFLHYTout0laZa3op9ttZ/exec",
       "catatan": "Rabu, 2 December 2026 - Jam ke-2"
     },
     {
