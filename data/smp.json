@@ -1,7 +1,7 @@
 {
   "jenjang": "SMP",
   "nama": "E-Ujian SMP Dua Mei",
-  "generated_at": "2026-12-02T14:56:53.060Z",
+  "generated_at": "2026-12-03T15:27:54.969Z",
   "jadwal": [
     {
       "id": "JDL-SMP-0010",
@@ -208,7 +208,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbyWiMeBSDJ2DNe1MLGvgG-qgZVF7x1hY0-ID66qgMp3650-72JTo0mND03OiRJ37Uzp/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-3"
     },
     {
@@ -221,7 +221,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwslhlrUJMUqWffZ7I0R_0HyNkcgzOaERl_Lj7dMeCH1fbJqxr_ZbLa3ZmYuWpG137d-g/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-3"
     },
     {
@@ -234,7 +234,7 @@
       "jam_mulai": "10:45:00",
       "jam_selesai": "11:45:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbxHObGEImnVWpPfIY6OGFPFZPa8VMuMNTgxBJs4Oy8_7ulHnRudHxgRgEc2FDqLrjMy/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-3"
     },
     {
@@ -247,7 +247,7 @@
       "jam_mulai": "7:30:00",
       "jam_selesai": "8:30:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbz14MMRyawA9IdYrfKdrfjA0GWVH7g_KAreNyQtdFAuAcuJtwe0-Hq-AZqbaraAx8wW-A/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-1"
     },
     {
@@ -260,7 +260,7 @@
       "jam_mulai": "7:30:00",
       "jam_selesai": "8:30:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbym6678STBdmL9-KWR3VZIDBBbFUArS1MCToPG5LEu7mufA2Xa1xB1pzZJUqmbJTW9I/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-1"
     },
     {
@@ -273,7 +273,7 @@
       "jam_mulai": "7:30:00",
       "jam_selesai": "8:30:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbxo3nXtHN8Tmg78uGLUvnZ1Gn-kK5UFLZEPtmI00Lk97s3rjvEU0wn_hpBKWwZUHyM3rg/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-1"
     },
     {
@@ -286,7 +286,7 @@
       "jam_mulai": "9:00:00",
       "jam_selesai": "10:00:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbx9Uw6Zw6GBj3wQsV0rPDp_vrB6kagMjDycYb4wx7OgFFwXTP-EOWLQG65dJnhxfokrbg/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-2"
     },
     {
@@ -299,7 +299,7 @@
       "jam_mulai": "9:00:00",
       "jam_selesai": "10:00:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwEuB8yzU7MFg8CFhaeNBASGN4xVSGgfog1l1zrekmyEq9IKnN1-_8To0Vd5m-AEeY/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-2"
     },
     {
@@ -312,7 +312,7 @@
       "jam_mulai": "9:00:00",
       "jam_selesai": "10:00:00",
       "status": "AKTIF",
-      "link_ujian": "https://script.google.com/macros/s/AKfycbwiPMLQxpIqGXoutxuyLPxG4Xyanw252Qq0fhi7B6V_qpBTHzINmAVNHjqPp77TL29A/exec",
+      "link_ujian": "",
       "catatan": "Kamis, 3 December 2026 - Jam ke-2"
     },
     {
@@ -325,7 +325,7 @@
       "jam_mulai": "7:30:00",
       "jam_selesai": "8:30:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxfthCJQhaDbiVLQZr3calswVbzRYSyj10e80FVJJIWrYdlu2b0UYMEh-ve_fQVpV4M/exec",
       "catatan": "Jum'at, 4 December 2026 - Jam ke-1"
     },
     {
@@ -338,7 +338,7 @@
       "jam_mulai": "7:30:00",
       "jam_selesai": "8:30:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbxu-WwX6ZtjiQahFrBQmzQUwaSUIvd8s7tYZBc0w2Qd3BOc9vBvilgjlB_sb4cbC7zE/exec",
       "catatan": "Jum'at, 4 December 2026 - Jam ke-1"
     },
     {
@@ -351,7 +351,7 @@
       "jam_mulai": "7:30:00",
       "jam_selesai": "8:30:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbzBfMBZLEOyu5E_3L6VR596thhSLm8d5Mu_5o1bNbyrBEFYeInNjTY6cLUN8BDgiDjNGg/exec",
       "catatan": "Jum'at, 4 December 2026 - Jam ke-1"
     },
     {
@@ -364,7 +364,7 @@
       "jam_mulai": "9:00:00",
       "jam_selesai": "10:00:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbw0_4fiDZaUi1t2ASmY7ogT0eHcoiNyGPs8_y8cYZEpMZ0RyD8pE-iTVREcv4IJSMQs/exec",
       "catatan": "Jum'at, 4 December 2026 - Jam ke-2"
     },
     {
@@ -377,7 +377,7 @@
       "jam_mulai": "9:00:00",
       "jam_selesai": "10:00:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycby5SCufDR2dYIXd7OJfSV_8_V_eyghAtwmAMNtZEKGMvs5ao52Gsu-AkoMXnsFcRMxgnQ/exec",
       "catatan": "Jum'at, 4 December 2026 - Jam ke-2"
     },
     {
@@ -390,7 +390,7 @@
       "jam_mulai": "9:00:00",
       "jam_selesai": "10:00:00",
       "status": "AKTIF",
-      "link_ujian": "",
+      "link_ujian": "https://script.google.com/macros/s/AKfycbx_e3vc60obqmiuRuLkgK8txKHAOs0ts2nKU_qj179xobNdK-uBuDVdh9wRxurKl98_jw/exec",
       "catatan": "Jum'at, 4 December 2026 - Jam ke-2"
     }
   ]
